@@ -1,0 +1,5 @@
+Sıralama Algoritmaları ve Karmaşıklık Analizi
+Algoritmaların performansını ölçmek için zaman ve bellek karmaşıklığı Big-O gösterimi ile ifade edilir.
+Bubble Sort (Kabarcık Sıralama): Yan yana duran elemanları karşılaştırarak yer değiştirir, en kötü durumda O(n^2) zaman karmaşıklığına sahiptir.
+Quick Sort (Hızlı Sıralama): Böl ve yönet (Divide and Conquer) yaklaşımını kullanır, ortalama durumda O(n log n) hızında çalışır.
+Binary Search (İkili Arama): Yalnızca sıralı dizilerde çalışır ve her adımda arama alanını yarıya indirerek O(log n) karmaşıklık sunar.

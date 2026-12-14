@@ -1,0 +1,11 @@
+Ornek_ID,Eposta_Metni,Beklenen_Ton,P1_Kisa,P2_Ayrintili,P3_FewShot,P4_Formatli
+1,"Sayın Yetkili, 14.12.2026 tarihli faturamın tarafıma iletilmesini arz ederim.",Resmi,Resmi,Resmi,Resmi,Resmi
+2,"Selam kanka, akşamki oyun için saat 9 gibi Discord'da toplanıyoruz unutma!",Samimi,Samimi,Samimi,Samimi,Samimi
+3,"Merhaba Ahmet Bey, yarınki toplantı saatini 14:00 olarak güncelleyebilir miyiz?",Yarı Resmi,Resmi,Yarı Resmi,Yarı Resmi,Yarı Resmi
+4,"Siparişim 5 gündür kargoya verilmedi, derhal iptal edilip ücretimin iadesini istiyorum!",Şikayet/Acil,Şikayet/Acil,Şikayet/Acil,Şikayet/Acil,Şikayet/Acil
+5,"Hocam merhaba, proje teslim formunu sisteme yükledim, kontrol edebilir misiniz?",Yarı Resmi,Samimi,Yarı Resmi,Yarı Resmi,Yarı Resmi
+6,"İlgili Makama, staj başvurumun değerlendirme süreci hakkında bilgi talep etmekteyim.",Resmi,Resmi,Resmi,Resmi,Resmi
+7,Ya yine sistem çöktü ders notlarına erişemiyorum acil bakar mısınız şu işe!,Şikayet/Acil,Samimi,Samimi,Şikayet/Acil,Şikayet/Acil
+8,"Selamlar, geçen hafta konuştuğumuz sunum taslağını ekte paylaşıyorum.",Yarı Resmi,Resmi,Resmi,Yarı Resmi,Yarı Resmi
+9,"Canım selam, yarın kampüste kahve içelim mi ders çıkışı?",Samimi,Samimi,Samimi,Samimi,Samimi
+10,Kurumunuzdan aldığım hizmetteki aksaklığın ivedilikle giderilmesini rica ederim.,Resmi,Şikayet/Acil,Resmi,Şikayet/Acil,Resmi

@@ -1,0 +1,5 @@
+Nesne Yönelimli Programlama (OOP) İlkeleri
+Nesne yönelimli programlama, yazılımı gerçek dünyadaki nesneleri modelleyen sınıflar ve nesneler üzerinden kurgular.
+Encapsulation (Kapsülleme): Sınıf içindeki verilerin doğrudan erişime kapatılıp kontrollü metotlar (getter/setter) üzerinden yönetilmesidir.
+Inheritance (Kalıtım): Bir alt sınıfın üst sınıfa ait özellik ve metotları miras alarak kod tekrarını azaltmasıdır.
+Polymorphism (Çok Biçimlilik): Aynı metot çağrısının farklı alt sınıflarda farklı davranışlar sergileyebilmesidir.

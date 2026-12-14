@@ -1,0 +1,5 @@
+İşletim Sistemlerinde Süreç (Process) ve İş Parçacığı (Thread)
+İşletim sistemi, donanım kaynaklarını yöneten ve uygulama yazılımlarına ortak servisler sunan temel sistem yazılımıdır.
+Process (Süreç): Çalışmakta olan bir program örneğidir ve kendine ait bağımsız bellek alanına (heap, stack) sahiptir.
+Thread (İş Parçacığı): Bir süreç içindeki en küçük yürütme birimidir ve aynı süreçteki diğer thread'lerle bellek alanını paylaşır.
+Context Switch (Bağlam Değiştirme): İşlemcinin bir süreçten diğerine geçerken mevcut sürecin durumunu kaydedip yeni sürecinkini yüklemesidir.
